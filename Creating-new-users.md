@@ -1,4 +1,4 @@
-# Creating new users for The Hidden Village: A Step-by-Step Guide
+# Creating new user login information for The Hidden Village: A Step-by-Step Guide
 
 ### Step 1
 Open the Firebase project console. Select the "All products" icon on the left side of the screen. 
