@@ -1,5 +1,5 @@
 Welcome to the hidden_village_v0.4 wiki, a collection of information about The hidden village v0.4.
-## Previous versions
+## Previous Versions
 * THV: no github available
 * THV-O v0.1: no github available 
 * THV-O v0.2: https://github.com/UW-MAGIC-lab/hidden_village
