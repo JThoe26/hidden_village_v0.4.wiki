@@ -28,9 +28,9 @@ Once the pop up below appears, select the "generate key" button.
 ![Screenshot 2023-10-11 162326](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/7e708bb9-4460-4af0-837d-b14a4c508409)
 
 ### Step 8
-This will save a JSON file for the Firebase admin SDK on your computer. You must locate the location where it is stored. It will show up under the downloads tab in file explorer if you are using Windows. Once you've located the JSON file, right-click it and choose "copy as path" from the menu that appears. If you are on mac you can follow this tutorial to copy file path https://setapp.com/how-to/how-to-find-the-path-of-a-file-in-mac#:~:tex
+This will save a JSON file for the Firebase admin SDK on your computer. You must locate the location where it is stored. It will show up under the downloads tab in file explorer if you are using Windows. Once you've located the JSON file, right-click it and choose "copy as path" from the menu that appears. If you are on mac you can follow this tutorial to copy file path https://setapp.com/how-to/how-to-find-the-path-of-a-file-in-mac#:~:text=While%20holding%20down%20the%20Control,file%20path%20name%5D%20as%20Pathname.
 ![Screenshot (1)](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/3f7e07bf-d867-47b9-b702-dae60ebec105)
-t=While%20holding%20down%20the%20Control,file%20path%20name%5D%20as%20Pathname.
+
 
 ### Step 9
 Once the path has been copied, launch the project in Visual Studio Code. Open the "export.js" file in the firebase folder which is inside of the src folder. Once you have the “export.js” file select the “path to Firebase Admin SDK” and paste the path location.
