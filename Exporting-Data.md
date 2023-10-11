@@ -50,7 +50,9 @@ Reopen Firebase on your web browser after entering the path correctly in the cod
 
 ### Step 13
 After copying the databaseURL. In VScode, open the export.js file again. Once the file has been opened, you must highlight "URL" as shown in the image below and then paste the copied databaseURl in its place. The images below depict how this modification should appear. 
-![Screenshot 2023-10-11 165016](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/9833a15b-5093-4416-ab65-79f01b9e1637)![Screenshot 2023-10-11 165417](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/dda75028-85ed-4017-b123-32902b0f9970)
+| Before                                                | After                                         |
+| ----------------------------------------------------- | --------------------------------------------- |
+| ![Screenshot 2023-10-11 165016](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/9833a15b-5093-4416-ab65-79f01b9e1637) | ![Screenshot 2023-10-11 165417](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/dda75028-85ed-4017-b123-32902b0f9970)|
 
 ### Step 14
 After these code modifications are completed, the data is almost ready for export. Installing the necessary dependencies is the final step. Open the terminal in the vscode project to accomplish this. You can do this by clicking the button that is circled in the image below.
