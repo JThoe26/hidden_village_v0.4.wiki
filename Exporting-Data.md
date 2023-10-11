@@ -45,16 +45,44 @@ In this step, you must change the path by deleting the double quotes surrounding
 ![Screenshot 2023-10-11 164444](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/c36d35f2-20c7-4104-8a76-c39f9da14819)
 
 ### Step 12
-- Reopen Firebase on your web browser after entering the path correctly in the code. You will have to return to the project settings "service accounts" page. If you have forgotten how to do this,  go through steps 1 through 5 again. You must copy the databaseURL inside of service accounts (be careful to copy just the url and not the quotation marks when copying).
+Reopen Firebase on your web browser after entering the path correctly in the code. You will have to return to the project settings "service accounts" page. If you have forgotten how to do this,  go through steps 1 through 5 again. You must copy the databaseURL inside of service accounts (be careful to copy just the url and not the quotation marks when copying).
 ![Screenshot 2023-10-11 164841](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/8e89d125-3e1e-4d86-9c4f-da31557ab8e4)
 
 ### Step 13
 After copying the databaseURL. In VScode, open the export.js file again. Once the file has been opened, you must highlight "URL" as shown in the image below and then paste the copied databaseURl in its place. The images below depict how this modification should appear. 
-![Screenshot 2023-10-11 165016](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/9833a15b-5093-4416-ab65-79f01b9e1637) ![Screenshot 2023-10-11 165417](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/dda75028-85ed-4017-b123-32902b0f9970)
+![Screenshot 2023-10-11 165016](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/9833a15b-5093-4416-ab65-79f01b9e1637)![Screenshot 2023-10-11 165417](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/dda75028-85ed-4017-b123-32902b0f9970)
 
 ### Step 14
 After these code modifications are completed, the data is almost ready for export. Installing the necessary dependencies is the final step. Open the terminal in the vscode project to accomplish this. You can do this by clicking the button that is circled in the image below.
 ![Screenshot 2023-10-11 165621](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/2d6dae1e-f904-4f87-bbf8-bddde383ec66)
 
 ### Step 15
-- After opening the terminal, you must copy the following commands and paste them there. They should look exactly like the image below if they are pasted correctly. If they do look the same you run them by pressing enter on your keyboard.  
+After opening the terminal, you must copy the following commands and paste them there. They should look exactly like the image below if they are pasted correctly. If they do look the same you run them by pressing enter on your keyboard.  
+```
+npm install firebase-admin 
+npm install csv-writer
+
+```
+![Screenshot 2023-10-11 165806](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/7c0478e5-75f3-48bb-bc9f-9824d3990b41)
+
+### Step 16
+After these dependencies have been installed, select "open in integrated terminal" by right-clicking on the firebase folder on the left side of the screen.
+![Screenshot (6)](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/c440c868-2106-43f8-aa5e-1f94ea06a2b3)
+
+### Step 17
+If the terminal is opened correctly, the \src\firebase in the path should be there as underlined in the image below.
+![Screenshot 2023-10-11 170609](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/532a8c48-26ea-49e4-9e3d-f77bfbbbbc00)
+
+### Step 18
+once the terminal is in the correct path run the command 
+```
+node export.js
+```
+![Screenshot 2023-10-11 171052](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/454afed2-0841-425e-98f1-91bbb0fa04e7)
+
+### Step 19
+You should see the message "Data exported to CSV and JSON" if everything went according to plan, and you can find the exported files in the downloads folder on your PC. 
+![Screenshot 2023-10-11 175300](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/7cfff77e-ac35-41c0-8247-5a2a9b7cb852)
+
+### Step 20
+Data extraction is complete! If you want to export data again follow steps 16-19. 
