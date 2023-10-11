@@ -63,7 +63,6 @@ After opening the terminal, you must copy the following commands and paste them 
 ```
 npm install firebase-admin 
 npm install csv-writer
-
 ```
 ![Screenshot 2023-10-11 165806](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/7c0478e5-75f3-48bb-bc9f-9824d3990b41)
 
