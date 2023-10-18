@@ -40,8 +40,12 @@ Once the path has been copied, launch the project in Visual Studio Code. Open th
 If pasted correctly it should appear similar to the image below.
 ![Screenshot 2023-10-11 164128](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/098a8e24-360d-4bd9-80b9-8866dfd6c62e)
 
+
 ### Step 11
-In this step, you must change the path by deleting the double quotes surrounding the path and replacing the back-slashes to forward-slashes. If done correctly, the path should resemble the one highlighted in red in the image below. 
+In this step, you must change the path by deleting the double quotes surrounding the path and replacing the back-slashes to forward-slashes. If done correctly, the path should resemble the one highlighted in red in the image below.  
+<img width="373" alt="copy_path_WRONG" src="https://github.com/JThoe26/hidden_village_v0.4/assets/97918848/29201e7a-234f-42ed-9030-50905844ba74">❌  
+<img width="364" alt="copy_path_CORRECT" src="https://github.com/JThoe26/hidden_village_v0.4/assets/97918848/7b0eeba9-f245-4776-955b-b594eb9a6050">✅  
+
 ![Screenshot 2023-10-11 164444](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/c36d35f2-20c7-4104-8a76-c39f9da14819)
 
 ### Step 12
