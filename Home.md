@@ -9,4 +9,10 @@ Welcome to the hidden_village_v0.4 wiki, a collection of information about The h
 * THV-O v0.2: https://github.com/UW-MAGIC-lab/hidden_village
 * THV-O v0.3: https://github.com/ctstewart/hidden_village
 ## Regression tests
+* [Capture button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Capture-Button)
+* [Done button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Done-Button)
+* [Edit button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Edit-Button)
+* [Reset button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Reset-Button)
+* [Save button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Save-Button)
+* [Tolerance button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Tolerance-Button)
 
