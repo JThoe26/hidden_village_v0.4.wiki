@@ -80,7 +80,8 @@ Reopen Firebase on your web browser. Go to your project settings (see steps 3 an
 ![Update 9](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/2ba443ca-877e-4273-aa42-3d6d752c0c11)
 
 ### Step 21
-Your ".env" file should resemble the one in the photo if you correctly copied and pasted it (although the values in your ".env" file will differ). Your firebase connection is complete if it appears to be similar to the one in the picture below.  
-![Update 10](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/2a94a99a-b631-4c83-aa25-a5d84be999d3)
+Your ".env" file should resemble the one in the photo if you correctly copied and pasted it (although the values in your ".env" file will differ). Your firebase connection is complete if it appears to be similar to the one in the picture below. As mentioned in the previous step, but to ensure it's done, make sure that this .env file is free of commas. 
+![Screenshot 2023-11-10 114900](https://github.com/JThoe26/hidden_village_v0.4/assets/112585010/4e45e6f6-ac3a-4f10-9a86-c102bea17a7f)
+
 
 You have completed the firebase configuration!
