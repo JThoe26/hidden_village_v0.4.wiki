@@ -16,5 +16,5 @@ Welcome to the hidden_village_v0.4 wiki, a collection of information about The h
 * [Save button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Save-Button)
 * [Tolerance button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Tolerance-Button)
 ## Further Capabilities Improvement
-https://github.com/JThoe26/hidden_village_v0.4/wiki/Further-Capabilities-Improvement
+[Capabilities](https://github.com/JThoe26/hidden_village_v0.4/wiki/Further-Capabilities-Improvement)
 
