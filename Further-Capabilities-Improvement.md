@@ -21,3 +21,5 @@ The main flaw with this attempt is the fact that only certain kinds of objects a
 
 # JSPixie Migration
 As it stands, The Hidden Village utilizes ReactPixie as the main package to render and create graphics. JSPixie is a similar graphics package that is used to render basic components with a lot more overall functionality and methods to use. For future development, our team recommends that The Hidden Village be migrated from using ReactPixie to PixieJS as its main package. There are a lot more methods in PixieJS that can be used for building basic shapes, and rendering more complex features.
+
+# Reduce Landmark Tracking
