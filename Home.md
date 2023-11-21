@@ -15,6 +15,8 @@ Welcome to the hidden_village_v0.4 wiki, a collection of information about The h
 * [Pose Authoring Reset button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Reset-Button)
 * [Pose Authoring Save button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Save-Button)
 * [Pose Authoring Tolerance button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Tolerance-Button)
+* [Conjecture Editor Text boxes](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Conjecture-Editor-Text)
+* [Conjecture Editor Publish button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Conjecture-Editor-Publish)
 ## Further Capabilities Improvement
 [Capabilities](https://github.com/JThoe26/hidden_village_v0.4/wiki/Further-Capabilities-Improvement)
 
