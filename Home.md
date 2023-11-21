@@ -8,7 +8,7 @@ Welcome to the hidden_village_v0.4 wiki, a collection of information about The h
 * THV-O v0.1: no github available 
 * THV-O v0.2: https://github.com/UW-MAGIC-lab/hidden_village
 * THV-O v0.3: https://github.com/ctstewart/hidden_village
-## Pose Authoring Regression Tests
+## Regression Tests
 * [Pose Authoring Capture button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Capture-Button)
 * [Pose Authoring Done button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Done-Button)
 * [Pose Authoring Edit button](https://github.com/JThoe26/hidden_village_v0.4/wiki/Regression-Test:-Pose-Authoring-Edit-Button)
