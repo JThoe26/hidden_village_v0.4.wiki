@@ -17,7 +17,7 @@ Within the the Conjecture Editor module of The Hidden Village, there exists a 'S
 7. Open the 'Draft' folder in the Realtime Database.
 
 **Assert:**
-1. Verify in the 'Draft' folder that any and all changes you made in the Conjecture Editor are present. This includes poses for each 'start', 'intermediate', and 'end' entries, and any text that was inputted which can be found under the 'input text' folder.
+1. Verify in the 'Draft' folder that any and all changes you made in the Conjecture Editor are present. This includes poses for each 'start', 'intermediate', and 'end' entries, and any text that was inputted which can be found under the 'Text Boxes' folder.
 2. When the user clicks on save draft, assuming some values are entered, the pop up appears with the message: Draft Saved.
 
 ### Edge cases
