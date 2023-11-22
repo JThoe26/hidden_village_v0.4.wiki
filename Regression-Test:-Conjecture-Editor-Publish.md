@@ -17,7 +17,7 @@ Within the the Conjecture Editor module of The Hidden Village, there exists a 'P
 7. Open the 'Final' folder in the Realtime Database.
 
 **Assert:**
-1. Verify in the 'Final' folder that any and all area under the conjecture you made in the Conjecture Editor are present. This includes poses for each 'start', 'intermediate', and 'end' entries, and any text which can be found under the 'input text' folder.
+1. Verify in the 'Final' folder that any and all area under the conjecture you made in the Conjecture Editor are present. This includes poses for each 'start', 'intermediate', and 'end' entries, and any text which can be found under the 'Text Boxes' folder.
 2. When the user clicks on publish, and all values are entered, the pop up appears with the message: Conjecture successfully published to database.
 
 ### Edge cases
