@@ -22,7 +22,7 @@ The Save Button is a react-based button within the Pose Sequence Editor that whe
 
 **Assert:**
 
-1. When the user clicks any of the pose boxes' edit button, a green outline will form around the box indicating that's the box in which you would like to save the pose to.
+1. When the user clicks any of the pose boxes' edit button, a green outline will form around the box indicating that's the box you want to save the pose to.
 2. When the user clicks any of the pose boxes' TOL% button, a popup will appear asking you to enter a number between 0-100
 
 ### Edge cases 
