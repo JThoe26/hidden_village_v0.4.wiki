@@ -1,7 +1,7 @@
 # Feature: Tolerance Button Functionality 
-Author: 
+Author: Ethan Macksam
 
-Date Added:
+Date Added: 11/26/23
 
 ### Description
 
