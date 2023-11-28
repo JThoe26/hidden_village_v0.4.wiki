@@ -13,7 +13,9 @@ The tolerance button is a react-based button within the Pose Sequence Editor tha
 4. In the Conjecture Editor, click on the blue button labeled "Pose Editor" to get to the Pose Sequence Editor.
 5. Click on that box's button labeled "TOL%" and enter any number between 0-100.
 6. Repeat step 5 with the other two boxes.
+
 **Assert:**
+
 1. 
 ### Edge cases 
 1. Entering any non-numeric values or any number greater than 100:
