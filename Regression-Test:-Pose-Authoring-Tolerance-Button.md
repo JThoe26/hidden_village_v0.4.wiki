@@ -14,6 +14,7 @@ The tolerance button is a react-based button within the Pose Sequence Editor tha
 5. Click on that box's button labeled "TOL%" and enter any number between 0-100.
 6. Hit the enter key, or click "ok" to save the value.
 6. Repeat step 5 with the other two boxes.
+
 **Assert:**
 
 1. Once the user enters their value, it will appear in the bottom right corner of that box.
