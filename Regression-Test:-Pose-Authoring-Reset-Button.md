@@ -16,9 +16,11 @@ There is a "reset" button located inside of the pose authoring module. Users can
 7. If you don't have any poses stored locally you will need to select the "capture" button. This will start an on-screen timer that starts at 10 and will capture your pose when the timer expires. 
 8. Once you have at least one pose recorded click on the "reset button.
 9. If the reset was successful, an on-screen notification should appear. 
+
 **Act:**
 1. The user clicks on the "reset" button. 
 2. This clears all on-screen pose drawings and resets all stored pose data in local storage. 
+
 **Assert:**
 1. pose jsons an tolerance values inside of local storage should be cleared. (this should not clear any other local storage values)
 2. On screen drawings of pose data should be erased.
