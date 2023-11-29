@@ -1,7 +1,7 @@
 # Feature: Reset Button Functionality 
-Author: 
+Author: Aidan Urbina
 
-Date Added:
+Date Added: 11/29/23
 
 ### Description
 
