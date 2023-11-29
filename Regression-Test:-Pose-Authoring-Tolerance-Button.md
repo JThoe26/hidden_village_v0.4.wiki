@@ -18,7 +18,7 @@ The tolerance button is a react-based button within the Pose Sequence Editor tha
 **Assert:**
 
 1. Once the user enters their value, it will appear in the bottom right corner of that box.
-2. If the user clicks the "Cancel" button inside the popup, the value will not be saved nor displayed.
+2. If the user clicks the Cancel Button inside the popup, the value will not be saved nor displayed.
 
 ### Edge cases 
 1. Entering any non-numeric values or any number greater than 100:
