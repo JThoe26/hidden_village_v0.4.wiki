@@ -22,3 +22,5 @@ The tolerance button is a react-based button within the Pose Sequence Editor tha
 ### Edge cases 
 1. Entering any non-numeric values or any number greater than 100:
 * If a user tries to input any non-numeric text, or any number greater than 100, the value will not get saved and a display message will popup saying "Please enter a valid tolerance value between 0-100".
+2. Not entering any value:
+* If a user does not enter any input inside of the popup box and hits either the enter key, or clicks "ok", the value will default to 50.
