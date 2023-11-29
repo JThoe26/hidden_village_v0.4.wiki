@@ -26,4 +26,5 @@ The Save Button is a react-based button within the Pose Sequence Editor that whe
 2. When the user clicks any of the pose boxes' TOL% button, a popup will appear asking you to enter a number between 0-100
 
 ### Edge cases 
-1. Once the user clicks the Save Button, a message will popup on screen saying "Saved Successfully".
+1. "Saved Successfully" popup message:
+* Once the user clicks the Save Button, a message will popup on screen saying "Saved Successfully".
