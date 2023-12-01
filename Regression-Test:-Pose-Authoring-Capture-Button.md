@@ -15,7 +15,7 @@ Within the Pose Editing module, which is located in the Conjecture Editor module
 5. Make a pose before the timer ends, your character should be visible on screen.
 
 **Assert:**
-1. Click a pose authoring box ('edit' button within that box) that you want to capture a pose for (start, intermediate, end).
+1. Click a pose edit box ('edit' button within that box) that you want to capture a pose for (start, intermediate, end).
 2. When user clicks on "Capture", a timer (originally 10 seconds) appears in the upper right of the screen within the Pose Editor.
 3. Timer should count down from starting number to zero.
 4. Checking local storage (shift + ctrl + i in Edge, then application) verify that the pose (start/intermediate/end.json) does not appear in local storage until the timer has ended AND the "Captured Pose" rectangle box appears on the screen.
