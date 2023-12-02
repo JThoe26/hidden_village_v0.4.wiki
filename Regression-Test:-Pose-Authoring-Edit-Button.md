@@ -28,4 +28,4 @@ There is a "edit" button located inside of the pose authoring module. Users can 
 
 ### Edge cases 
 1. Switching poses with the edit button during capture.
-       - In this case the state will properly update and draw the pose with the up to date state value.
+      - In this case the state will properly update and draw the pose with the up to date state value.
