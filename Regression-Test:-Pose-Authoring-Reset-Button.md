@@ -5,6 +5,7 @@ Date Added: 11/29/23
 
 ### Description
 There is a "reset" button located inside of the pose authoring module. Users can use this button to clear their current recorded poses on the screen. This will also delete all of the associated data from local storage. 
+
 ### Step-by-Step Instruction to Replicate Successful use of the feature
 **Arrange:**
 1. Open the hidden village on your device.
