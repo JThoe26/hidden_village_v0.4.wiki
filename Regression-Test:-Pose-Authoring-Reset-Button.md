@@ -27,4 +27,4 @@ There is a "reset" button located inside of the pose authoring module. Users can
 3. A notification should appear on screen that poses have been reset correctly. 
 ### Edge cases 
 1. No pose data is stored
-* In this case the notification will still appear but no data will be cleared from local strorage.
+      - In this case the notification will still appear but no data will be cleared from local storage.
