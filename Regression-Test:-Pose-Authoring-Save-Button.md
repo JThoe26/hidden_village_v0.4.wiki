@@ -4,7 +4,7 @@ Author: Ethan Macksam
 Date Added: 11/26/23
 
 ### Description
-The Save Button is a react-based button within the Pose Sequence Editor that when clicked, saves the users current start, intermediate, and end poses, along with their respective tolerance percentages, and writes them to the Firebase database.
+The Save Button is a react-based button within the Pose Sequence Editor that when clicked, saves the user's current start, intermediate, and end poses, along with their respective tolerance percentages, and writes them to the Firebase database.
 ### Step-by-Step Instruction to Replicate Successful use of the feature
 **Arrange:**
 
